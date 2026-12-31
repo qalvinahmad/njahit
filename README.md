@@ -6,6 +6,8 @@
 
 > First stage with sample data. Prices are examples, payment is simulated and body measurements need a server before real use.
 
+**[Live demo](https://njahit.vercel.app)**
+
 ## Features
 
 - Live garment preview with a price breakdown
