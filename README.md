@@ -2,7 +2,7 @@
 <h1 align="center">Njahit</h1>
 <p align="center">Order tailoring, embroidery, badges and screen printing.</p>
 
-<p align="center"><img src="assets/screen-1.png" width="820" alt="Choosing a service"></p>
+<p align="center"><img src="assets/screen-1.png" width="820" alt="Home page"></p>
 
 > First stage with sample data. Prices are examples, payment is simulated and body measurements need a server before real use.
 
